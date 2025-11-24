@@ -26,7 +26,7 @@ function App() {
     setIsLoading(true);
 
     try {
-      const apiKey = "AIzaSyCd2IOm7kSCjmrmnGxTChTd7A_6nhKFP4w";
+      const apiKey = "process.env.API_KEY";
 
       const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${apiKey}`;
 
